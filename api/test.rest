@@ -1,0 +1,35 @@
+GET http://localhost:3000/students/
+
+
+###
+DELETE http://localhost:3000/students/10
+
+
+###
+GET http://localhost:3000/test
+
+###
+POST http://localhost:3000/students/ajout
+Content-Type:  application/json
+
+{
+    "nom": "Kambou",
+    "prenom": "eeeeee",
+    "age": 12,
+    "telephone" : "3445553",
+    "sexe": "M",
+    
+} 
+
+###
+PUT  http://localhost:3000/students/1
+Content-Type:  application/json
+
+{
+    "nom": "Kambou",
+    "prenom": "Leeeeee",
+    "age": 12,
+    "telephone" : "34445553",
+    "sexe": "M",
+    "created_at": "2026-01-23 09:33:58"
+} 
